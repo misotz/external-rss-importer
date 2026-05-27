@@ -1,0 +1,19 @@
+# Project-specific
+plans.md
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Local environment
+.env
+wp-config-local.php

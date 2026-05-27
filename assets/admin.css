@@ -1,0 +1,72 @@
+.eri-admin-page .eri-admin-grid {
+	display: grid;
+	grid-template-columns: minmax(320px, 440px) 1fr;
+	gap: 24px;
+	align-items: start;
+	margin-top: 16px;
+}
+
+.eri-admin-page .eri-form-panel,
+.eri-admin-page .eri-list-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 16px;
+}
+
+.eri-admin-page .eri-category-select {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+}
+
+.eri-admin-page .notice {
+	margin: 12px 0 0;
+}
+
+.eri-admin-page .eri-form-panel .form-table th,
+.eri-admin-page .eri-form-panel .form-table td {
+	display: block;
+	width: 100%;
+	padding: 8px 0;
+}
+
+.eri-admin-page .eri-form-panel .form-table th {
+	padding-bottom: 4px;
+}
+
+.eri-admin-page .eri-form-panel .form-table td {
+	padding-top: 0;
+}
+
+.eri-admin-page .eri-form-panel .form-table input[type='text'],
+.eri-admin-page .eri-form-panel .form-table input[type='url'],
+.eri-admin-page .eri-form-panel .form-table select {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	box-sizing: border-box;
+}
+
+.eri-admin-page .eri-form-panel .regular-text {
+	width: 100%;
+}
+
+.eri-admin-page .eri-list-panel table {
+	table-layout: fixed;
+	width: 100%;
+}
+
+.eri-admin-page .eri-feed-url-cell a {
+	display: inline-block;
+	max-width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	vertical-align: bottom;
+}
+
+@media (max-width: 1000px) {
+	.eri-admin-page .eri-admin-grid {
+		grid-template-columns: 1fr;
+	}
+}
